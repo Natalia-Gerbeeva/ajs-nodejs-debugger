@@ -1,0 +1,26 @@
+{
+  "name": "ajs-nodejs-debugger",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Natalia-Gerbeeva/ajs-nodejs-debugger.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Natalia-Gerbeeva/ajs-nodejs-debugger/issues"
+  },
+  "homepage": "https://github.com/Natalia-Gerbeeva/ajs-nodejs-debugger#readme",
+  "devDependencies": {
+    "eslint": "^10.4.0",
+    "prettier": "^3.8.3"
+  }
+}
